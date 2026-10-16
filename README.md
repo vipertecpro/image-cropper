@@ -1,5 +1,7 @@
 # Image Cropper for NativePHP — a native image cropper & editor
 
+![Latest version](https://img.shields.io/packagist/v/vipertecpro/image-cropper) ![Tests](https://img.shields.io/github/actions/workflow/status/vipertecpro/image-cropper/tests.yml?branch=main&label=tests) ![PHP](https://img.shields.io/packagist/dependency-v/vipertecpro/image-cropper/php) ![NativePHP Mobile](https://img.shields.io/packagist/dependency-v/vipertecpro/image-cropper/nativephp%2Fmobile) ![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-informational) ![Licence](https://img.shields.io/packagist/l/vipertecpro/image-cropper) ![Downloads](https://img.shields.io/packagist/dt/vipertecpro/image-cropper)
+
 Open a **fully native** crop & edit screen from PHP — the user drags, pinch-zooms
 and two-finger-rotates the image behind a crop frame, then you get a **real
 cropped file** back. Written in SwiftUI (iOS) and Jetpack Compose (Android), with
